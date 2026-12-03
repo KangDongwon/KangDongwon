@@ -4,6 +4,12 @@
 
 실제 돈이 오가는 서비스를 출시하고 운영하면서 결제 검증, 정산, 상태 자동화, 비용 최적화처럼 **서비스가 안정적으로 굴러가게 하는 서비스**에 자신이 있습니다.
 
+<a href="https://organized-key-b49.notion.site/3f005f91c8ce802da02ddc784abed808">
+  <img src="https://img.shields.io/badge/📜%20포트폴리오%20보러가기-000000?style=for-the-badge&logo=notion&logoColor=white"/>
+</a>
+
+> 프로젝트별 상세 설명, 기술적 고민과 해결 과정은 **[노션 포트폴리오](https://organized-key-b49.notion.site/3f005f91c8ce802da02ddc784abed808)** 에 정리해 두었습니다.
+
 <br>
 
 ## 🛠 Tech Stack
