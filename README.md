@@ -22,7 +22,7 @@
 
 **Etc**
 <br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black"/> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black"/>
 
 <br>
 
